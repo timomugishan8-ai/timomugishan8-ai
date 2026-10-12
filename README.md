@@ -128,6 +128,41 @@ Python | Object-Oriented Programming
 
 ---
 
+### 🚌 School Transport Management System
+
+A Python-based school transport management application developed as a collaborative **Object-Oriented Programming** project at Uganda Christian University. The system models real-world school transport operations, including learner registration, vehicle and route management, subscriptions, passenger capacity, transport charges, and operating-cost analysis.
+
+**Key Features**
+
+* Learner registration and management
+* Bus, minibus, and van management
+* Route creation and vehicle assignment
+* Learner transport subscriptions
+* Passenger and vehicle-capacity management
+* Transport charge and operating-cost calculations
+* Search and validation functionality
+* Custom exception handling
+
+**OOP Concepts Demonstrated**
+
+* **Encapsulation** — protecting and controlling access to object data
+* **Abstraction** — defining common behaviour through an abstract vehicle class
+* **Inheritance** — deriving `Bus`, `Minibus`, and `Van` from `TransportVehicle`
+* **Polymorphism** — allowing different vehicle types to provide their own implementations of transport calculations
+
+**Architecture**
+`TransportMenu` → `TransportSystem` → `Learner / Route / Subscription / TransportVehicle`
+
+**Key Learning**
+This project strengthened my understanding of how OOP principles move beyond theory and become tools for designing maintainable, modular software around real-world problems.
+
+Tools:
+Python | Object-Oriented Programming | Git | GitHub
+
+➡️ Repository: **https://github.com/GROUP-7-DATA-SCIENCE-CLASS/School-Transport-Management-System**
+
+---
+
 ### 🌱 Cassava Yield Statistical Analysis
 
 A statistical analysis project investigating relationships between agricultural variables and cassava productivity using R and R Markdown, with emphasis on yield relationships, tillage methods, and fertilizer treatments.
@@ -158,6 +193,8 @@ R | RStudio | R Markdown | tidyverse | ggplot2 | Statistical Testing
 - ✅ Sales Dashboard
 - ✅ Cassava Yield Analysis
 - ✅ Diamond Pricing Analysis
+- ✅ HR Payroll System
+- ✅ School Transport Management System
 - 🔄 Customer Churn Prediction
 - 🔄 Fraud Detection System
 - 🔄 Agriculture Yield Prediction
