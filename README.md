@@ -97,6 +97,18 @@ An end-to-end business intelligence project analysing sales performance, profita
 
 **Tools:** Python | SQL | Power BI
 
+#### [Jumia Website Text Scraping and Analysis](https://github.com/timomugishan8-ai/Jumia-Website-Text-Scraping-and-Analysis)
+
+An end-to-end web-scraping and retail analytics project focused on collecting product data from Jumia Kenya, storing records in SQLite or PostgreSQL, cleaning the data, and analysing retail price trends over time.
+
+**Key Work**
+- Website text and product data scraping
+- Data storage and organisation using relational databases
+- Data cleaning and preparation
+- Time-series analysis of retail prices
+
+**Tools:** Python | Web Scraping | SQLite | PostgreSQL | Data Analysis
+
 #### [Diamond Price Exploratory Data Analysis](https://github.com/timomugishan8-ai/Diamonds-dataset-analysis)
 
 An R-based exploratory analysis of diamond characteristics and their relationships with price, including data-quality assessment, outlier treatment, correlation analysis, and ANOVA. The project identifies candidate predictors for future regression modelling.
@@ -162,12 +174,6 @@ A collaborative full-stack web application developed during the UCU Recess works
 A Python desktop application for managing multi-branch campus pharmacy operations, including medicine inventory, branch-specific stock, prescriptions, dispensing transactions, and low-stock reporting. It uses a layered architecture with services, repositories, and a SQLite database.
 
 **Tools:** Python | Tkinter | SQLite | OOP | Unit Testing
-
-#### [LMS Assist](https://github.com/timomugishan8-ai/LMS-Assist-Project)
-
-An academic prompt-engineering and AI-agent prototype for a fictional SACCO member-service assistant. The project explores versioned prompts, retrieval, deterministic tools, evaluation, red-team testing, and human escalation.
-
-**Tools:** Python | Prompt Engineering | AI Agent Evaluation | Unit Testing
 
 #### [AgriSense — Mukono Farm Operations](https://github.com/timomugishan8-ai/Agrisense-System)
 
