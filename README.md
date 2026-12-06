@@ -78,113 +78,127 @@ Currently, I am building toward a career in Machine Learning Engineering by deve
 
 ## 🌟 Featured Projects
 
-### 📊 Sales Performance Dashboard
+My projects are organised into four areas that reflect how I apply data science, analytics, and software development to practical problems.
 
-An end-to-end business intelligence project analyzing sales performance, profitability, customer segments, and regional trends using the Sample Superstore dataset.
+### 📊 1. Data Analysis & Business Intelligence
 
-**Workflow**
-- Data cleaning and preparation
-- Exploratory Data Analysis
-- SQL data processing
+Projects focused on transforming raw data into clear findings, business insights, and decision-support outputs.
+
+#### [Sales Performance Dashboard](https://github.com/timomugishan8-ai/Superstore-Sales-Analytics-Dashboard)
+
+An end-to-end business intelligence project analysing sales performance, profitability, customer segments, and regional trends using the Sample Superstore dataset.
+
+**Key Work**
+- Data cleaning, preparation, and exploratory analysis
+- SQL-based data processing
 - Interactive Power BI dashboard development
-- Business recommendations
+- Analysis of product, customer, and regional performance
+- Business insights and recommendations
 
-**Key Insights**
-- Identified high-performing product categories
-- Analyzed profitability drivers
-- Evaluated customer segment performance
-- Highlighted regional opportunities
+**Tools:** Python | SQL | Power BI
 
-Tools:
-Python | Power BI
+#### [Diamond Price Exploratory Data Analysis](https://github.com/timomugishan8-ai/Diamonds-dataset-analysis)
 
-➡️ Repository: **https://github.com/timomugishan8-ai/Superstore-Sales-Analytics-Dashboard**
+An R-based exploratory analysis of diamond characteristics and their relationships with price, including data-quality assessment, outlier treatment, correlation analysis, and ANOVA. The project identifies candidate predictors for future regression modelling.
+
+**Tools:** R | R Markdown | tidyverse | ggplot2 | Statistical Testing
 
 ---
 
-### 👥 HR Payroll Management System
+### 🤖 2. Machine Learning & Predictive Analytics
 
-A Python-based payroll management system built using Object-Oriented Programming principles to automate weekly salary calculations, overtime pay, tax deductions, and payslip generation.
+Projects applying statistical learning and machine learning techniques to classification, prediction, and decision-support problems.
 
-**Workflow**
-- Designed an Employee class and PayrollSystem class
-- Implemented weekly salary and overtime calculations
-- Applied 1.5× overtime pay after 40 hours
-- Implemented tax deductions
-- Generated employee payslips
-- Added exception handling for invalid operations
+#### [Datheon Machine Learning & Data Science Internship](https://github.com/timomugishan8-ai/Datheon_Machine_Learning_and_Data_Science_Internship.)
 
-**Key Concepts**
-- Encapsulation
-- Classes and objects
-- Constructors and methods
-- Exception handling
-- Object-oriented system design
+A collection of applied machine learning projects completed during the Datheon internship, covering classification, regression, and customer analytics.
 
-Tools:
-Python | Object-Oriented Programming
+**Project Highlights**
+- Iris flower classification using Logistic Regression and Decision Trees
+- House price prediction using OLS, Ridge, and Lasso regression
+- Telecommunications customer churn prediction using Random Forest and XGBoost
+- Data preparation, feature engineering, model comparison, and evaluation
 
-➡️ Repository: **https://github.com/timomugishan8-ai/HR-Payroll-System**
+**Tools:** Python | Jupyter Notebook | Pandas | Scikit-learn | XGBoost
+
+#### [Credit Card Fraud Detection](https://github.com/timomugishan8-ai/Credit-Card-Fraud-Detection-Project)
+
+A fraud analytics and machine learning project exploring transaction patterns and developing a workflow for identifying potentially fraudulent financial transactions. It considers class imbalance and the importance of evaluating fraud detection beyond raw accuracy.
+
+**Tools:** Python | SQL | Power BI | Machine Learning
 
 ---
 
-### 🚌 School Transport Management System
+### 💻 3. Software Development & Data Applications
 
-A Python-based school transport management application developed as a collaborative **Object-Oriented Programming** project at Uganda Christian University. The system models real-world school transport operations, including learner registration, vehicle and route management, subscriptions, passenger capacity, transport charges, and operating-cost analysis.
+Applications and systems built to address operational, organisational, and user-focused problems.
 
-**Key Features**
+#### [HR Payroll Management System](https://github.com/timomugishan8-ai/HR-Payroll-System)
 
-* Learner registration and management
-* Bus, minibus, and van management
-* Route creation and vehicle assignment
-* Learner transport subscriptions
-* Passenger and vehicle-capacity management
-* Transport charge and operating-cost calculations
-* Search and validation functionality
-* Custom exception handling
+A Python-based payroll application that automates weekly salary calculations, overtime pay, tax deductions, and payslip generation using object-oriented programming.
 
-**OOP Concepts Demonstrated**
+**Key Concepts:** Classes and objects | Encapsulation | Exception handling | Payroll logic
 
-* **Encapsulation** — protecting and controlling access to object data
-* **Abstraction** — defining common behaviour through an abstract vehicle class
-* **Inheritance** — deriving `Bus`, `Minibus`, and `Van` from `TransportVehicle`
-* **Polymorphism** — allowing different vehicle types to provide their own implementations of transport calculations
+**Tools:** Python | Object-Oriented Programming
 
-**Architecture**
-`TransportMenu` → `TransportSystem` → `Learner / Route / Subscription / TransportVehicle`
+#### [School Transport Management System](https://github.com/GROUP-7-DATA-SCIENCE-CLASS/School-Transport-Management-System)
 
-**Key Learning**
-This project strengthened my understanding of how OOP principles move beyond theory and become tools for designing maintainable, modular software around real-world problems.
+A collaborative Python application modelling school transport operations, including learner registration, vehicle and route management, subscriptions, passenger capacity, transport charges, and operating-cost analysis.
 
-Tools:
-Python | Object-Oriented Programming | Git | GitHub
+**Key Concepts:** Abstraction | Encapsulation | Inheritance | Polymorphism
 
-➡️ Repository: **https://github.com/GROUP-7-DATA-SCIENCE-CLASS/School-Transport-Management-System**
+**Tools:** Python | Object-Oriented Programming | Git | GitHub
+
+#### [Rated Uganda News Platform](https://github.com/timomugishan8-ai/Rated-Uganda)
+
+A collaborative full-stack web application developed during the UCU Recess workshop. The platform is designed to provide a digital environment for publishing and accessing local news, with a React frontend, Node.js/Express backend, and MySQL database.
+
+**My Contribution:** Documentation and UX
+
+**Tools:** React | JavaScript | Node.js | Express | MySQL | Git | GitHub
+
+#### [UCU Campus Pharmacy Management System](https://github.com/timomugishan8-ai/UCU-Campus-Pharmacy-Management-System)
+
+A Python desktop application for managing multi-branch campus pharmacy operations, including medicine inventory, branch-specific stock, prescriptions, dispensing transactions, and low-stock reporting. It uses a layered architecture with services, repositories, and a SQLite database.
+
+**Tools:** Python | Tkinter | SQLite | OOP | Unit Testing
+
+#### [LMS Assist](https://github.com/timomugishan8-ai/LMS-Assist-Project)
+
+An academic prompt-engineering and AI-agent prototype for a fictional SACCO member-service assistant. The project explores versioned prompts, retrieval, deterministic tools, evaluation, red-team testing, and human escalation.
+
+**Tools:** Python | Prompt Engineering | AI Agent Evaluation | Unit Testing
+
+#### [AgriSense — Mukono Farm Operations](https://github.com/timomugishan8-ai/Agrisense-System)
+
+A smart farming operations application designed around a dashboard for weather, soil, alerts, crop nutrition, recommendations, and market prices. It combines a web interface with API services and a Cloudflare D1 data layer.
+
+**Tools:** JavaScript | HTML | CSS | Cloudflare Workers | SQLite / D1
 
 ---
 
-### 🌱 Cassava Yield Statistical Analysis
+### 🔬 4. Research & Applied Data Science
 
-A statistical analysis project investigating relationships between agricultural variables and cassava productivity using R and R Markdown, with emphasis on yield relationships, tillage methods, and fertilizer treatments.
+Projects applying statistical analysis and data-driven methods to questions in agriculture and other real-world domains.
 
-**Workflow**
+#### [Cassava Yield Statistical Analysis](https://github.com/timomugishan8-ai/Cassava-yield-statistical-analysis)
+
+A statistical study investigating relationships between agricultural variables and cassava productivity using R and R Markdown, with emphasis on yield relationships, tillage methods, and fertilizer treatments.
+
+**Analytical Workflow**
 - Data inspection and quality assessment
 - Missing-value and duplicate checks
 - Outlier detection and winsorization
-- Exploratory data visualization
+- Exploratory data visualisation
 - Statistical hypothesis testing
-- Interpretation and agricultural recommendations
+- Interpretation of agricultural findings
 
-**Key Insights**
-- Total tubers per hectare showed a significant positive relationship with total weight per hectare (Spearman's ρ ≈ 0.649, p < 0.001)
-- No statistically significant yield difference was found between conventional and minimum tillage
-- No significant association was found between tillage method and fertilizer treatment (χ² p = 1.00)
-- Fertilizer treatment was associated with significant differences in total weight per hectare (Kruskal–Wallis p ≈ 0.041)
+**Selected Findings**
+- Total tubers per hectare showed a significant positive relationship with total weight per hectare (Spearman's ρ ≈ 0.649, p < 0.001).
+- No statistically significant yield difference was found between conventional and minimum tillage.
+- Fertilizer treatment was associated with significant differences in total weight per hectare (Kruskal–Wallis p ≈ 0.041).
 
-Tools:
-R | RStudio | R Markdown | tidyverse | ggplot2 | Statistical Testing
-
-➡️ Repository: **https://github.com/timomugishan8-ai/Cassava-yield-statistical-analysis**
+**Tools:** R | RStudio | R Markdown | tidyverse | ggplot2 | Statistical Testing
 
 ---
 
